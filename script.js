@@ -64,7 +64,7 @@ const I18N = {
 // 以后你只需要改这里的 label / price / image 文本即可。
 const PRODUCT_CONFIG = {
   "industrial-metals-alloy-steel": [
-    { label: "Alloy steel bar",   price: "USD 600 - 800 / MT", image: "eggs.jpg" },
+    { label: "Alloy steel bar",   price: "USD 600 - 800 / MT", image/"eggs.jpg" },
     { label: "Alloy steel plate", price: "USD 650 - 900 / MT", image: "images/industrial-metals-alloy-steel-2.jpg" },
     { label: "Alloy steel billet",price: "USD 550 - 750 / MT", image: "images/industrial-metals-alloy-steel-3.jpg" },
   ],
