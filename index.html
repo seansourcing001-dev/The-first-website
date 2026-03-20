@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home Page - Sean Sourcing Trading Firm</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="home">
+    <header>
+      <div class="navBar">
+        <div class="navLeft">
+          <div class="brandSmall">Sean Sourcing Trading Firm</div>
+          <nav aria-label="Primary navigation">
+            <a href="index.html" data-i18n-key="navHome">Home Page</a>
+            <a href="products.html" data-i18n-key="navProducts">The Products</a>
+            <a href="contact.html" data-i18n-key="navContact">Contact Us</a>
+          </nav>
+        </div>
+
+        <div class="langWrap">
+          <label class="tiny" for="langSelect" data-i18n-key="placeholderLang">Language</label>
+          <select id="langSelect" aria-label="Language">
+            <option value="en" selected>English</option>
+            <option value="zh">中文</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <div class="heroCard">
+          <p class="tagline" data-i18n-key="tagline">
+            Global sourcing, trading, and supply—connecting reliable manufacturers with buyers worldwide.
+          </p>
+          <h1 class="companyName">Sean Sourcing Trading Firm</h1>
+          <p class="muted">
+            We support sourcing and trading with clear requirements, competitive pricing, and reliable logistics.
+          </p>
+        </div>
+
+        <div class="heroCard">
+          <div class="tiny muted" style="margin-bottom: 10px;">Company Image</div>
+          <div class="imgFrame" role="img" aria-label="Company image">
+            <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#fff1c7" />
+                  <stop offset="1" stop-color="#f5c27b" />
+                </linearGradient>
+              </defs>
+              <rect width="800" height="600" fill="url(#g)" />
+              <g fill="#92400e" opacity="0.9">
+                <circle cx="140" cy="150" r="70" opacity="0.35"/>
+                <circle cx="650" cy="120" r="90" opacity="0.25"/>
+                <circle cx="610" cy="480" r="120" opacity="0.2"/>
+              </g>
+              <rect x="95" y="220" width="610" height="210" rx="18" fill="rgba(255,255,255,0.65)" stroke="rgba(146,64,14,0.25)"/>
+              <text x="400" y="320" text-anchor="middle" font-size="34" font-weight="800" fill="#92400e">
+                Sean Sourcing
+              </text>
+              <text x="400" y="370" text-anchor="middle" font-size="22" font-weight="700" fill="#92400e" opacity="0.9">
+                Trading Firm
+              </text>
+              <text x="400" y="420" text-anchor="middle" font-size="16" fill="#92400e" opacity="0.7">
+                Quality • Cost • Delivery
+              </text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid2">
+        <div class="card">
+          <h2 class="sectionTitle" data-i18n-key="aboutTitle">About Us</h2>
+          <p class="muted">
+            <span data-i18n-key="aboutBody">
+              Sean Sourcing Trading Firm is a procurement and trading partner focused on quality, cost-efficiency, and dependable delivery. We help businesses source the right goods with clear communication from inquiry to shipment.
+            </span>
+          </p>
+        </div>
+
+        <div class="card">
+          <h2 class="sectionTitle" data-i18n-key="servicesTitle">Services</h2>
+          <ul class="list">
+            <li>Sourcing & Procurement</li>
+            <li>Quality Inspection</li>
+            <li>Logistics Coordination</li>
+            <li>Bulk Trading</li>
+            <li>Documentation & Compliance</li>
+            <li>After-Sales Support</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card" style="margin-top: 18px;">
+        <h2 class="sectionTitle" data-i18n-key="advantagesTitle">Advantages</h2>
+        <ul class="list">
+          <li>Verified Suppliers</li>
+          <li>Competitive Pricing</li>
+          <li>Transparent Communication</li>
+          <li>On-time Delivery Focus</li>
+          <li>Long-term Partnerships</li>
+        </ul>
+      </section>
+
+      <section class="card" style="margin-top: 18px;">
+        <h2 class="sectionTitle" data-i18n-key="contactTitle">Contact Us</h2>
+        <p class="muted" data-i18n-key="contactBody">
+          Send us your requirements and we will respond promptly with availability, pricing, and next steps.
+        </p>
+
+        <div class="contactGrid" style="margin-top: 14px;">
+          <div class="contactItem">
+            <div class="label" data-i18n-key="emailLabel">Email</div>
+            <div class="value">
+              <a href="mailto:your-email@example.com">your-email@example.com</a>
+            </div>
+          </div>
+          <div class="contactItem">
+            <div class="label" data-i18n-key="whatsappLabel">WhatsApp</div>
+            <div class="value">
+              <a href="https://wa.me/1234567890" target="_blank" rel="noreferrer">+1 234 567 890</a>
+            </div>
+          </div>
+          <div class="contactItem">
+            <div class="label" data-i18n-key="wechatLabel">WeChat</div>
+            <div class="value">
+              <span>your-wechat-id</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 12px;">
+          <a class="btn" href="products.html">the products we do</a>
+        </div>
+
+        <div class="footerNote" style="margin-top: 12px;" data-i18n-key="noteReplace">
+          Tip: Replace the placeholder contact details with your real ones (phone, WeChat ID, email).
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+

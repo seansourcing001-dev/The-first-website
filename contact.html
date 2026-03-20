@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us - Sean Sourcing Trading Firm</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-page="contact">
+    <header>
+      <div class="navBar">
+        <div class="navLeft">
+          <div class="brandSmall">Sean Sourcing Trading Firm</div>
+          <nav aria-label="Primary navigation">
+            <a href="index.html" data-i18n-key="navHome">Home Page</a>
+            <a href="products.html" data-i18n-key="navProducts">The Products</a>
+            <a href="contact.html" data-i18n-key="navContact">Contact Us</a>
+          </nav>
+        </div>
+
+        <div class="langWrap">
+          <label class="tiny" for="langSelect" data-i18n-key="placeholderLang">Language</label>
+          <select id="langSelect" aria-label="Language">
+            <option value="en" selected>English</option>
+            <option value="zh">中文</option>
+          </select>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card" id="contact">
+        <h2 class="sectionTitle" data-i18n-key="contactTitle">Contact Us</h2>
+        <p class="muted" data-i18n-key="contactBody">
+          Send us your requirements and we will respond promptly with availability, pricing, and next steps.
+        </p>
+
+        <div class="footerNote" id="subcatNote" style="margin-top: 8px;">
+          <!-- Filled by small script below -->
+        </div>
+
+        <div class="contactGrid" style="margin-top: 16px;">
+          <div class="card" style="padding: 14px;">
+            <div class="contactItem" style="margin: 0;">
+              <div class="label" data-i18n-key="emailLabel">Email</div>
+              <div class="value">
+                <a href="mailto:your-email@example.com">your-email@example.com</a>
+              </div>
+            </div>
+            <div class="footerNote" style="margin-top: 10px;">
+              Email us your product list, specs, and target quantity.
+            </div>
+          </div>
+
+          <div class="card" style="padding: 14px;">
+            <div class="contactItem" style="margin: 0;">
+              <div class="label" data-i18n-key="whatsappLabel">WhatsApp</div>
+              <div class="value">
+                <a href="https://wa.me/1234567890" target="_blank" rel="noreferrer">+1 234 567 890</a>
+              </div>
+            </div>
+            <div class="footerNote" style="margin-top: 10px;">
+              Best for quick replies and photos of requirements.
+            </div>
+          </div>
+
+          <div class="card" style="padding: 14px;">
+            <div class="contactItem" style="margin: 0;">
+              <div class="label" data-i18n-key="wechatLabel">WeChat</div>
+              <div class="value">
+                <span>your-wechat-id</span>
+              </div>
+            </div>
+            <div class="footerNote" style="margin-top: 10px;">
+              Add us and share your request details.
+            </div>
+          </div>
+
+          <div class="card" style="padding: 14px;">
+            <div class="tiny muted" style="margin-bottom: 10px;">WeChat QR (placeholder)</div>
+            <div class="imgFrame" aria-label="WeChat QR placeholder">
+              <svg viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+                <rect width="800" height="600" fill="rgba(255,255,255,0.55)" />
+                <rect x="120" y="120" width="560" height="360" rx="24" fill="rgba(255,246,216,0.8)" stroke="rgba(146,64,14,0.25)"/>
+                <g fill="#92400e" opacity="0.18">
+                  <rect x="170" y="170" width="40" height="40" />
+                  <rect x="230" y="170" width="40" height="40" />
+                  <rect x="290" y="170" width="40" height="40" />
+                  <rect x="350" y="170" width="40" height="40" />
+                  <rect x="410" y="170" width="40" height="40" />
+                  <rect x="470" y="170" width="40" height="40" />
+                  <rect x="530" y="170" width="40" height="40" />
+                  <rect x="590" y="170" width="40" height="40" />
+                  <rect x="170" y="230" width="40" height="40" />
+                  <rect x="230" y="230" width="40" height="40" />
+                  <rect x="290" y="230" width="40" height="40" />
+                  <rect x="350" y="230" width="40" height="40" />
+                  <rect x="410" y="230" width="40" height="40" />
+                  <rect x="470" y="230" width="40" height="40" />
+                  <rect x="530" y="230" width="40" height="40" />
+                  <rect x="590" y="230" width="40" height="40" />
+                  <rect x="170" y="290" width="40" height="40" />
+                  <rect x="230" y="290" width="40" height="40" />
+                  <rect x="350" y="290" width="40" height="40" />
+                  <rect x="470" y="290" width="40" height="40" />
+                  <rect x="530" y="290" width="40" height="40" />
+                  <rect x="590" y="290" width="40" height="40" />
+                </g>
+                <text x="400" y="520" text-anchor="middle" font-size="18" fill="#92400e" opacity="0.7">
+                  Replace with your real QR code image
+                </text>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="footerNote" style="margin-top: 14px;" data-i18n-key="noteReplace">
+          Tip: Replace the placeholder contact details with your real ones (phone, WeChat ID, email).
+        </div>
+
+        <div class="card" style="margin-top: 16px;">
+          <h3 style="margin: 0 0 10px;" data-i18n-key="contactFormTitle">Quick Inquiry</h3>
+          <form id="contactForm">
+            <label class="tiny muted" for="name" style="display:block;margin-bottom:6px;" data-i18n-key="formName">Your Name</label>
+            <input id="name" type="text" required style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--border);margin-bottom:12px;" />
+
+            <label class="tiny muted" for="email" style="display:block;margin-bottom:6px;" data-i18n-key="formEmail">Your Email</label>
+            <input id="email" type="email" required style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--border);margin-bottom:12px;" />
+
+            <label class="tiny muted" for="message" style="display:block;margin-bottom:6px;" data-i18n-key="formMessage">What do you need?</label>
+            <textarea id="message" required rows="4" style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--border);margin-bottom:14px;"></textarea>
+
+            <button class="btn" type="submit" style="cursor:pointer;"> <span data-i18n-key="formSend">Send Message</span></button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        const params = new URLSearchParams(window.location.search);
+        const subcat = params.get("subcat");
+        const el = document.getElementById("subcatNote");
+        if (!el) return;
+        if (subcat) {
+          el.textContent = "Inquiry topic: " + subcat.replace(/-/g, " ");
+        } else {
+          el.textContent = "";
+        }
+      })();
+    </script>
+  </body>
+</html>
+
